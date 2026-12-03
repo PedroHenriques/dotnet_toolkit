@@ -28,7 +28,7 @@
     <PackageReference Include="LaunchDarkly.ServerSdk" Version="8.18.0"></PackageReference>
     <PackageReference Include="MongoDB.Driver" Version="3.14.1"></PackageReference>
     <PackageReference Include="Newtonsoft.Json" Version="13.0.4"></PackageReference>
-    <PackageReference Include="NRedisStack" Version="1.8.0"></PackageReference>
+    <PackageReference Include="NRedisStack" Version="1.9.0"></PackageReference>
   </ItemGroup>
   <ItemGroup Condition=" &#39;$(TargetFramework)&#39; == &#39;net8.0&#39; Or &#39;$(TargetFramework)&#39; == &#39;net9.0&#39; ">
     <PackageReference Include="OpenTelemetry.Exporter.Console" Version="1.20.1"></PackageReference>

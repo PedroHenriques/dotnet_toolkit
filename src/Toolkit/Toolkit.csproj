@@ -35,9 +35,9 @@
     <PackageReference Include="OpenTelemetry.Exporter.OpenTelemetryProtocol" Version="1.20.1"></PackageReference>
     <PackageReference Include="OpenTelemetry.Extensions.Hosting" Version="1.20.1"></PackageReference>
   </ItemGroup>
-  <ItemGroup Condition=" &#39;$(TargetFramework)&#39; == &#39;net10.0&#39; ">
-    <PackageReference Include="OpenTelemetry.Exporter.Console" Version="1.21.0"></PackageReference>
-    <PackageReference Include="OpenTelemetry.Exporter.OpenTelemetryProtocol" Version="1.21.0"></PackageReference>
-    <PackageReference Include="OpenTelemetry.Extensions.Hosting" Version="1.21.0"></PackageReference>
+  <ItemGroup Condition=" '$(TargetFramework)' == 'net10.0' ">
+    <PackageReference Include="OpenTelemetry.Exporter.Console" Version="1.22.0"></PackageReference>
+    <PackageReference Include="OpenTelemetry.Exporter.OpenTelemetryProtocol" Version="1.22.0"></PackageReference>
+    <PackageReference Include="OpenTelemetry.Extensions.Hosting" Version="1.22.0"></PackageReference>
   </ItemGroup>
 </Project>
